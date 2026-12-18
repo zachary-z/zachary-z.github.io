@@ -6,10 +6,10 @@
     <title>Zachary Zitzewitz - Academics</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/computer-modern@0.1.3/cmu-serif.css" rel="stylesheet">
     <style>
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'CMU Serif', 'Computer Modern', serif;
             background-color: #f8fafc; /* Light blue-gray background */
             color: #334155; /* Darker text */
         }
@@ -44,18 +44,37 @@
             <!-- Education Entry 1 -->
             <div class="border-b border-gray-200 pb-6 mb-6 last:border-b-0 last:pb-0 last:mb-0">
                 <div class="flex items-start"> <!-- Use items-start to align content to the top -->
-                    <img src="photos/yale-logo.png" alt="University Logo" class="w-16 h-16 mr-6 object-contain flex-shrink-0"> <!-- Removed rounded-full -->
+                    <img src="photos/mit-logo.png" alt="University Logo" class="w-16 h-16 mr-6 object-contain flex-shrink-0"> <!-- Removed rounded-full -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-red-900 mb-1">
+                            Massachusetts Institute of Technology
+                        </h3>
+                        <p class="text-gray-600 mb-1"><span class="font-bold">Ph.D.</span>, Electrical Engineering and Computer Science</p>
+                        <p class="text-gray-500 text-sm mb-3">
+                            Expected Graduation: May 2031 </p>
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            <span class="font-medium">GPA:</span> 3.98 / 4.00
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Education Entry 1 -->
+            <div class="border-b border-gray-200 pb-6 mb-6 last:border-b-0 last:pb-0 last:mb-0">
+                <div class="flex items-start"> <!-- Use items-start to align content to the top -->
+                    <img src="photos/yale-logo.png" alt="College Logo" class="w-16 h-16 mr-6 object-contain flex-shrink-0"> <!-- Removed rounded-full -->
                     <div>
                         <h3 class="text-xl font-semibold text-blue-900 mb-1">
                             Yale University
                         </h3>
-                        <p class="text-gray-600 mb-1"><span class="font-bold">Bachelor of Science</span>, Intensive Physics and Mathematics</p>
+                        <p class="text-gray-600 mb-1"><span class="font-bold">B.S.</span>, Intensive Physics and Mathematics</p>
                         <p class="text-gray-600 mb-1"><span class="font-bold">Certificate</span>, Quantum Science & Engineering</p>
                         <p class="text-gray-500 text-sm mb-3">
-                            Expected Graduation: May 2026 <span class="text-gray-500">* I am graduating in 7 semesters, taking the Fall 2025 semester off to conduct research at Yale full time.</span></p>
+                            Graduation: May 2026 (7 semesters) </p>
                         </p>
                         <p class="text-gray-700 leading-relaxed">
-                            <span class="font-medium">GPA:</span> 3.98 / 4.00
+                            <span class="font-medium">GPA:</span> 5.00 / 5.00
                         </p>
                     </div>
                 </div>
@@ -64,7 +83,7 @@
             <!-- Education Entry 2 (if applicable) -->
             <div class="border-b border-gray-200 pb-6 mb-6 last:border-b-0 last:pb-0 last:mb-0">
                 <div class="flex items-start"> <!-- Use items-start to align content to the top -->
-                    <img src="photos/proof-logo.png" alt="College Logo" class="w-16 h-16 mr-6 object-contain flex-shrink-0"> <!-- Removed rounded-full -->
+                    <img src="photos/proof-logo.png" alt="High School Logo" class="w-16 h-16 mr-6 object-contain flex-shrink-0"> <!-- Removed rounded-full -->
                     <div>
                         <h3 class="text-xl font-semibold text-purple-900 mb-1">Proof School</h3>
                         <p class="text-gray-600 mb-1">
@@ -88,53 +107,55 @@
             <div class="flex items-start justify-between mb-1">
                 <h2 class="text-3xl font-bold text-gray-900 mb-6">Relevant Coursework</h2>
                 <div class="text-gray-900 text-sm flex flex-col items-end">
-                    <p>Graduate Level&dagger;</p>
-                    <p>Audited Fall 2025*</p>
+                    <p>Graduate Level<sup>&dagger;</sup></p>
                 </div>
             </div>
 
             <!-- Coursework -->
+            <h3 class="text-xl font-semibold text-gray-900">Electrical Engineering and Computer Science</h3>
+                        <ul class="list-disc list-outside pl-5 text-gray-700">
+                            <li><b>MIT:</b>
+                                Robotic Manipulation<sup>&dagger;</sup>, Computational Imaging: Physics to Algorithms<sup>&dagger;</sup>,
+                                Advances in Computer Vision<sup>&dagger;</sup>, Silicon Photonics<sup>&dagger;</sup>
+                            </li>
+                            <li><b>Yale:</b>
+                                Physics & Computation<sup>&dagger;</sup>,
+                                Probabilistic Machine Learning<sup>&dagger;</sup>,
+                                Computational Intelligence for Games<sup>&dagger;</sup>, Natural Language Processing<sup>&dagger;</sup>,
+                                Mathematical Linguistics<sup>&dagger;</sup>, Data Structures & Programming in C/C++, Quantum Information Processing & Communication
+                            </li>
+                            <li><b>Proof:</b> 
+                                Computer Architecture, Computer Graphics, The Structure & Interpretation of Computer Programs, Independent Study in CS
+                            </li>
+                        </ul>
+
             <div class="border-b border-gray-200 pb-6 mb-6 last:border-b-0 last:pb-0 last:mb-0">
                 <div class="flex items-start"> <!-- Use items-start to align content to the top -->
                     <div>
                         <h3 class="text-xl font-semibold text-gray-900 mb-1">Physics</h3>
-                        <ul class="list-disc list-inside text-gray-700 mb-3">
+                        <ul class="list-disc list-outside pl-5 text-gray-700 mb-3">
                             <li><b>Yale:</b>
                                 Classical Mechanics, Electrodynamics, Quantum Mechanics I and II,
-                                Adv. Quantum Chemistry&dagger;, Statistical Physics&dagger;, Solid State Physics&dagger;,
-                                Optics with Applications&dagger;, Optics & Quantum Electronics&dagger;,
-                                Light-Matter Interactions&dagger;*, Relativistic Field Theory&dagger;*, Nonlinear Optics & Lasers&dagger;, Circuit Quantum Electrodynamics&dagger;;
+                                Adv. Quantum Chemistry<sup>&dagger;</sup>, Statistical Physics<sup>&dagger;</sup>, Solid State Physics<sup>&dagger;</sup>,
+                                Optics with Applications<sup>&dagger;</sup>, Optics & Quantum Electronics<sup>&dagger;</sup>,
+                                Nonlinear Optics & Lasers<sup>&dagger;</sup>, Circuit Quantum Electrodynamics<sup>&dagger;</sup>;
                                 Modern Physical Measurement II, Adv. Physics Laboratory
                             </li>
                         </ul>
 
                         <h3 class="text-xl font-semibold text-gray-900 mb-1">Mathematics</h3>
-                        <ul class="list-disc list-inside text-gray-700 mb-3">
+                        <ul class="list-disc list-outside pl-5 text-gray-700 mb-3">
                             <li><b>Yale:</b>
                                 Vector Analysis & Integration on Manifolds, Lebesgue Integration & Fourier Series,
-                                Complex Analysis, Functional Analysis&dagger;, Abstract Algebra, Lie Algebra,
-                                Differential Geometry; Statistical Methods with Applications in Science & Finance&dagger;,
-                                Advanced Stochastic Processes&dagger;*, Adv. Microeconomic Theory,
-                                Seminar on Optimal Transport
+                                Complex Analysis, Functional Analysis<sup>&dagger;</sup>, Abstract Algebra, Lie Algebra,
+                                Differential Geometry; Statistical Methods with Applications in Science & Finance<sup>&dagger;</sup>,
+                                Adv. Microeconomic Theory, Seminar on Optimal Transport
                             </li>
                             <li><b>Proof:</b>
                                 Multivariable Calculus, Linear Algebra, Real Analysis, Differential Equations,
                                 Dynamical Systems & Chaos Theory, Optimization, Statistics, Stochastic Processes,
                                 Graph Theory, Combinatorics, Partition Theory, Game Theory; Number Theory,
                                 Continued Fractions, Quadratic Forms & Number Fields, Algebraic Topology, Category Theory
-                            </li>
-                        </ul>
-
-                        <h3 class="text-xl font-semibold text-gray-900">Computer Science</h3>
-                        <ul class="list-disc list-inside text-gray-700">
-                            <li><b>Yale:</b>
-                                Quantum Information Processing & Communication, Physics & Computation&dagger;,
-                                Probabilistic Machine Learning&dagger;, Geometric & Topological Methods in Machine Learning&dagger;*,
-                                Computational Intelligence for Games&dagger;, Natural Language Processing&dagger;,
-                                Mathematical Linguistics&dagger;, Data Structures & Programming in C/C++
-                            </li>
-                            <li><b>Proof:</b> 
-                                Computer Architecture, Computer Graphics, The Structure & Interpretation of Computer Programs, Independent Study in CS
                             </li>
                         </ul>
                     </div>
@@ -145,16 +166,21 @@
         <section class="bg-white p-8 md:p-10 rounded-lg shadow-xl mb-12">
             <h2 class="text-3xl font-bold text-gray-900 mb-6">Awards & Honors</h2>
             <ul class="list-disc list-inside text-gray-700 space-y-2">
-                <li>Regeneron STS Scholar (top 300 nationally)</li>
+                <li>NSF Graduate Research Fellowship</li>
+                <li>Joseph T. Corso and Lily J. Corso Fellowship</li>
+                <li>Optica Student Leadership Award</li>
+                <li>Yale DeForest Pioneers Prize for distinguished creative achievement in physics </li>
+                <li>Yale ΦBK (Phi Beta Kappa) honor society</li>
+                <li>Yale ΣΠΣ (Sigma Pi Sigma) physics honor society</li>
                 <li>Yale Undergraduate Research Conference: 1st place</li>
                 <li>Yale Science & Engineering Association Grant award</li>
-                <li>Yale ΣΠΣ (Sigma Pi Sigma) Physics Honor Society</li>
                 <li>Yale CS: best NLP presentation (out of 100+ students)</li>
                 <li>MIT iQuHACK: 1st place</li>
                 <li>MIT iQuHACK: outstanding scientific achievement</li>
                 <li>MIT Lincoln Laboratory Intern Innovative Idea Challenge finalist</li>
                 <li>NASA/MIT Zero Robotics: 2nd place internationally</li>
                 <li>NASA Connecticut Space Grant award</li>
+                <li>Regeneron STS Scholar (top 300 nationally)</li>
                 <li>USA Astronomy & Astrophysics Olympiad: top 20 nationally</li>
                 <li>USA Physics Olympiad: honorable mention (top 100 nationally)</li>
                 <li>USA Computing Olympiad: gold division</li>
